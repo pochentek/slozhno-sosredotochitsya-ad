@@ -162,3 +162,24 @@
 .text-link:focus-visible {
   outline: 1px solid currentColor;
 }
+
+.gallery,
+.gallery__images {
+  display: grid;
+  gap: var(--page-padding, 10px);
+}
+
+.gallery__image {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  object-fit: cover;
+}
+
+.footer {
+  place-items: center;
+}
+
+.footer .page-title {
+  text-shadow: 2px 2px 0 var(--accent-color, #ff0070);
+}
